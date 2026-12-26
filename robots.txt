@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://madewellmachinery.com/sitemap-index.xml
